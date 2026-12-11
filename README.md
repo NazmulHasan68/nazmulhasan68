@@ -18,6 +18,8 @@ Full Stack Web Developer with <b>5+ years</b> of experience building scalable ME
 
 
 <h3>Tech Stack </h3>
+
+
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
