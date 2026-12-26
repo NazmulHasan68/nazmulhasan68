@@ -17,7 +17,7 @@ Full Stack Web Developer with <b> 5+ years</b> of experience building scalable M
 
 
 
-<h3>Tech Stack </h3>
+<h3>Tech Stack  . </h3>
 
 
 <p>
